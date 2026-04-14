@@ -54,6 +54,17 @@ void should_assert_handler(int signal)
     }\
 } while(0)
 
+#define should_approximate(code1, code2, epsilon) do {\
+    printf("\nTEST: " #code1 " should == " #code2);\
+    int is_above_lower_bound = (code1) > ((code2) - (epsilon));\
+    int is_below_upper_bound = (code1) < ((code2) + (epsilon));\
+    if (is_above_lower_bound && is_below_upper_bound) {\
+        printf(SUCCESS_MSG);\
+    } else {\
+        printf(FAILURE_MSG);\
+    }\
+} while(0)
+
 #define should_true(code) do {\
     printf("\nTEST: " #code " should be true");\
     if ((code)) {\

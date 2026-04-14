@@ -15,8 +15,11 @@ BINS := $(CFILES:.c=.o)
 all: $(BINS)
 	$(foreach bin, $(BINS), ./$(bin);)
 
-darray: darray.o
-	./dynamic_array_tests.o
+darray: darray_tests.o
+	./darray_tests.o
+
+matrix: matrix_tests.o
+	./matrix_tests.o
 
 %.o:%.c
 	$(CC) $(CFLAGS) $^ -o $@ $(LFLAGS)
