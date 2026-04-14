@@ -25,6 +25,7 @@ typedef struct darray_header{
     if(arr == NULL)\
     {\
         arr = malloc(INIT_CAPACITY * sizeof(*arr) + sizeof(darray_header));\
+        assert(arr != NULL);\
         *(darray_header *)arr = (darray_header){.size = 0, .capacity = INIT_CAPACITY};\
         arr = (void *)((darray_header *)arr + 1);\
     }\

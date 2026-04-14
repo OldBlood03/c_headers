@@ -114,6 +114,8 @@ void test_darray_capacity_growth(void) {
     }
 
     should_equal(darray_size(arr), 1000);
+    // SHUT UP fanalyzer
+    assert(darray_size(arr) == 1000);
     should_equal(arr[500], 500);
     should_equal(arr[999], 999);
 

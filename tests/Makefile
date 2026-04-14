@@ -7,7 +7,9 @@ CFLAGS := -Wall -Wextra -Wpedantic -Werror -Wformat=2 -Wshadow\
           -Wlogical-op -Wshift-overflow=2 -Wduplicated-cond -Wcast-align\
           -Wcast-qual -Wconversion -Wundef -Wstrict-prototypes -Wmissing-prototypes\
           -Wmissing-declarations -Wvla -Wfloat-equal -Wunreachable-code\
-          -fanalyzer -fsanitize=undefined,address $(addprefix -I, $(INCLUDES))
+          -fanalyzer -fno-analyzer-state-merge -fno-analyzer-state-purge\
+		  --param=analyzer-max-recursion-depth=1000\
+		  -fsanitize=undefined,address $(addprefix -I, $(INCLUDES))
 
 CFILES := $(wildcard *.c)
 BINS := $(CFILES:.c=.o)
