@@ -5,3 +5,7 @@ of the things I need frequently enough, so that I can concentrate on making some
 # CURRENTLY IMPLEMENTED
 - dynamic arrays: darray.h
 - common matrix operations (inefficient): matrix.h
+
+# DEPENDENCIES
+
+- termbox2 from https://github.com/termbox/termbox2
