@@ -4,3 +4,4 @@ of the things I need frequently enough, so that I can concentrate on making some
 
 # CURRENTLY IMPLEMENTED
 - dynamic arrays: darray.h
+- common matrix operations (inefficient): matrix.h
