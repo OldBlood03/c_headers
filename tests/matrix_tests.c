@@ -5,13 +5,13 @@
 #define EPSILON 1e-6
 
 double map_add_one(double val);
-void run_matrix_api_tests();
+void run_matrix_api_tests(void);
 
 double map_add_one(double val) {
     return val + 1;
 }
 
-void run_matrix_api_tests() {
+void run_matrix_api_tests(void) {
     // ==========================================
     // 1. Matrix Creation & Common Access Tests
     // ==========================================
